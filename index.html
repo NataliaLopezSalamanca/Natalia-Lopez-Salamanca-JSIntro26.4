@@ -17,6 +17,7 @@
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#connect">Connect</a>
+        <a href="#message-form">Leave a Message</a>
     </nav>
 </header>
 
@@ -67,6 +68,28 @@
 </div>
 </main>
 
+<section id="message-form">
+<h2>Leave a Message</h2>
+<form name="leave_message" method="post">
+<div>
+    <label for="usersName">Name:</label>
+    <input type="text" id="usersName" name="usersName" required>
+    <label for="usersEmail">Email:</label>
+    <input type="email" name="usersEmail" required>
+    <label for="usersMessage">Message:</label>
+    <textarea name="usersMessage" required></textarea>
+    <button type="submit">Submit</button>
+    <br>
+</div>
+</form>
+</section>
+
+<section id="messages">
+    <h2>Messages</h2>
+    <ul></ul>
+</section>
+
 <script src="js/index.js"></script>
 </body>
 </html>
+

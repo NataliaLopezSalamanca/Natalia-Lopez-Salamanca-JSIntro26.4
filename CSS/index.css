@@ -99,3 +99,28 @@ nav a:hover {
 .column {
     margin: 0 15px;
 }
+
+#messages {
+  display: none;
+}
+
+#messages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#messages li {
+    background-color: white;
+    color: black;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+#messages ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
