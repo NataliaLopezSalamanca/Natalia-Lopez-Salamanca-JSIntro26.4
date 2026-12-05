@@ -17,6 +17,7 @@
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#connect">Connect</a>
+        <a href="#message-form">Leave a Message</a>
     </nav>
 </header>
 
@@ -24,7 +25,7 @@
 <main>
 <div id="about" class="about">
     <h2>About</h2>
-<p>From restaurant and retail work to an aspiring software engineer.</p>
+<p>From restaurant, retail, and security work to an aspiring software engineer.</p>
     </div>
     
 <div id="experience" class="experience">
@@ -55,7 +56,6 @@
     <a href="https://www.linkedin.com/in/nlsalamanca/">LinkedIn Profile</a>
 </div>
 
-
 <div class="column">
     <a href="https://github.com/NataliaLopezSalamanca">GitHub Profile</a>
 </div>
@@ -66,6 +66,27 @@
 </div>
 </div>
 </main>
+
+<section id="message-form">
+<h2>Leave a Message</h2>
+<form name="leave_message" method="post">
+<div>
+    <label for="usersName">Name:</label>
+    <input type="text" id="usersName" name="usersName" required>
+    <label for="usersEmail">Email:</label>
+    <input type="email" name="usersEmail" required>
+    <label for="usersMessage">Message:</label>
+    <textarea name="usersMessage" required></textarea>
+    <button type="submit">Submit</button>
+    <br>
+</div>
+</form>
+</section>
+
+<section id="messages">
+    <h2>Messages</h2>
+    <ul></ul>
+</section>
 
 <script src="js/index.js"></script>
 </body>
