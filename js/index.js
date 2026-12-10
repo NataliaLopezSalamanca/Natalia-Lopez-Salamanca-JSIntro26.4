@@ -73,7 +73,7 @@ messageForm.addEventListener("submit", (event) => {
 
 
 
-//Fetching GitHub repositories and displaying them in the projects section
+//Fetching recent GitHub repositories and displaying them in the projects section
 fetch("https://api.github.com/users/natalialopezsalamanca/repos?sort=updated&per_page=10")
   .then((response) => {
     if (!response.ok) {
@@ -82,6 +82,8 @@ fetch("https://api.github.com/users/natalialopezsalamanca/repos?sort=updated&per
     return response.json();
   })
   .then((repositories) => {
+    console.log(repositories);
+
     const projectSection = document.getElementById("projects");
     const projectList = projectSection?.querySelector("ul");
 
@@ -92,8 +94,9 @@ fetch("https://api.github.com/users/natalialopezsalamanca/repos?sort=updated&per
 
     projectList.replaceChildren();
 
-    repositories.forEach((repo) => {
-      const projectItem = document.createElement("li");
+    for (let i = 0; i < repositories.length; i++) {
+      const repo = repositories[i];
+      const project = document.createElement("li");
       const projectLink = document.createElement("a");
 
       projectLink.href = repo.html_url;
@@ -101,9 +104,9 @@ fetch("https://api.github.com/users/natalialopezsalamanca/repos?sort=updated&per
       projectLink.target = "_blank";
       projectLink.rel = "noopener noreferrer";
 
-      projectItem.appendChild(projectLink);
-      projectList.appendChild(projectItem);
-    });
+      project.appendChild(projectLink);
+      projectList.appendChild(project);
+    }
 
     console.log("Repos fetched successfully!");
   })
