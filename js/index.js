@@ -70,3 +70,43 @@ messageForm.addEventListener("submit", (event) => {
   updateMessageSectionVisibility();
   messageForm.reset();
 });
+
+
+
+//Fetching GitHub repositories and displaying them in the projects section
+fetch("https://api.github.com/users/natalialopezsalamanca/repos?sort=updated&per_page=10")
+  .then((response) => {
+    if (!response.ok) {
+      throw new Error(`GitHub API error: ${response.status}`);
+    }
+    return response.json();
+  })
+  .then((repositories) => {
+    const projectSection = document.getElementById("projects");
+    const projectList = projectSection?.querySelector("ul");
+
+    if (!projectList) {
+      console.warn("Could not find a <ul> inside #projects.");
+      return;
+    }
+
+    projectList.replaceChildren();
+
+    repositories.forEach((repo) => {
+      const projectItem = document.createElement("li");
+      const projectLink = document.createElement("a");
+
+      projectLink.href = repo.html_url;
+      projectLink.textContent = repo.name;
+      projectLink.target = "_blank";
+      projectLink.rel = "noopener noreferrer";
+
+      projectItem.appendChild(projectLink);
+      projectList.appendChild(projectItem);
+    });
+
+    console.log("Repos fetched successfully!");
+  })
+  .catch((error) => {
+    console.error("Error fetching repositories:", error);
+  });
