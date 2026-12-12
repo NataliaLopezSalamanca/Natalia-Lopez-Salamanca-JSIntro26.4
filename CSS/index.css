@@ -200,10 +200,17 @@ form[name="leave_message"] {
 
 body {
   background-color: pink;
-  color: #1f2328; 
+  color: #1f2328;}
 
 
-.dark-surface {
+h2 {
+  font-size: 30px;
+  color: #1f2328;
+  font-weight: bold;
+}
+
+.dark-surface,
+.dark-surface h2 {
   background-color: #181a24;
   color: #ffffff;
 }
