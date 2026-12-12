@@ -197,3 +197,26 @@ form[name="leave_message"] {
     border-radius: 6px;
     text-decoration: none;
 }
+
+body {
+  background-color: pink;
+  color: #1f2328;}
+
+
+h2 {
+  font-size: 30px;
+  color: #1f2328;
+  font-weight: bold;
+}
+
+.dark-surface,
+.dark-surface h2 {
+  background-color: #181a24;
+  color: #ffffff;
+}
+
+footer {
+  color: #1f2328;
+  padding: 1rem 0;
+  margin-top: 2rem;
+}

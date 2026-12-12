@@ -71,7 +71,10 @@ messageForm.addEventListener("submit", (event) => {
   messageForm.reset();
 });
 
-
+const footer = document.createElement("footer");
+footer.className = "site-footer";
+// ... append copyright / links ...
+document.body.appendChild(footer);
 
 //Fetching recent GitHub repositories and displaying them in the projects section
 fetch("https://api.github.com/users/natalialopezsalamanca/repos?sort=updated&per_page=10")
