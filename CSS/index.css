@@ -102,7 +102,6 @@ nav a:hover {
 
 
 #messages {
-    display: none;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -132,7 +131,7 @@ button {
     border-radius: 5px;
 }
 
-input: focus, textarea:focus {
+input:focus, textarea:focus {
     outline: none;
     border: 2px solid black;
 }
@@ -173,6 +172,7 @@ form[name="leave_message"] {
 }
 
 #projects ul {
+    display: flex;
     list-style-type: none;
     padding: 0;
     margin: 0;
