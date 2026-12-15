@@ -1,3 +1,4 @@
+/* This affects all h1 headings */
 h1 {
     font-size: 40px;
     color: white;
@@ -11,6 +12,7 @@ h2 {
     font-weight: bold;
 }
 
+/* Paragraph text font size */
 p {
     font-size: 20px;
 }
@@ -31,6 +33,7 @@ body {
     
 }
 
+/* This changes the form of the navigation buttons */
 nav a {
     color: white;
     margin: 0 10px;
@@ -122,6 +125,7 @@ nav a:hover {
     margin: 0;
 }
 
+/* Changes how the button is layed out on the page. */
 button {
     background-color: white;
     color: black;
@@ -152,6 +156,7 @@ input, textarea {
     border: 1px solid black;
     margin-bottom: 10px;
 }
+
 
 form[name="leave_message"] > div {
     display: flex;
@@ -209,6 +214,7 @@ h2 {
   font-weight: bold;
 }
 
+/* When there's a dark area on the page, the text will be white. */
 .dark-surface,
 .dark-surface h2 {
   background-color: #181a24;
